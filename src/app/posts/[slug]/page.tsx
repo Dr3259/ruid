@@ -35,7 +35,7 @@ export default function PostPage({ params }: { params: { slug: string } }) {
     <article className="animate-fade-in">
       <div className="container mx-auto px-4 md:px-6 py-16 max-w-4xl">
         <header className="mb-12 text-center">
-          <h1 className="text-4xl md:text-6xl font-headline font-bold tracking-tight text-foreground mb-6">{post.title}</h1>
+          <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-foreground mb-6">{post.title}</h1>
           <div className="flex items-center justify-center space-x-6 text-muted-foreground text-sm font-body">
             <div className="flex items-center gap-2">
               <CalendarDays className="h-4 w-4" />

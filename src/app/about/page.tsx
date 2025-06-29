@@ -19,7 +19,7 @@ export default function AboutPage() {
             />
           </div>
           <div className="space-y-6">
-            <h1 className="text-5xl lg:text-6xl font-headline font-bold text-foreground">About Éclat</h1>
+            <h1 className="text-5xl lg:text-6xl font-bold bg-gradient-to-br from-primary to-accent bg-clip-text text-transparent">About Éclat</h1>
             <p className="text-lg text-muted-foreground leading-relaxed">
               Éclat is a celebration of refined taste and the art of living beautifully. It's a personal space where I share my passions, from the timeless elegance of classic literature to the fleeting beauty of a sunset.
             </p>

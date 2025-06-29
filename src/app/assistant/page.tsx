@@ -60,7 +60,7 @@ export default function AssistantPage() {
           <div className="inline-flex items-center justify-center bg-secondary p-4 rounded-full mb-6">
             <Sparkles className="h-10 w-10 text-primary" />
           </div>
-          <h1 className="text-5xl lg:text-6xl font-headline font-bold">AI Layout Assistant</h1>
+          <h1 className="text-5xl lg:text-6xl font-bold bg-gradient-to-br from-primary to-accent bg-clip-text text-transparent">AI Layout Assistant</h1>
           <p className="mt-4 text-lg text-muted-foreground">
             Stuck on how to present your post? Let our AI suggest beautiful, engaging layouts for you.
           </p>
@@ -68,7 +68,7 @@ export default function AssistantPage() {
         
         <Card className="shadow-lg">
           <CardHeader>
-            <CardTitle className="font-headline text-2xl">Generate Layout Ideas</CardTitle>
+            <CardTitle>Generate Layout Ideas</CardTitle>
             <CardDescription>Enter your blog post content and a theme to get started.</CardDescription>
           </CardHeader>
           <CardContent>
@@ -114,7 +114,7 @@ export default function AssistantPage() {
         <div className="mt-12">
           {isLoading && (
             <div className="space-y-4">
-              <h2 className="text-3xl font-headline font-bold mb-6 text-center">Thinking...</h2>
+              <h2 className="text-3xl font-bold mb-6 text-center">Thinking...</h2>
               <Skeleton className="h-28 w-full rounded-lg" />
               <Skeleton className="h-28 w-full rounded-lg" />
               <Skeleton className="h-28 w-full rounded-lg" />
@@ -123,7 +123,7 @@ export default function AssistantPage() {
 
           {suggestions.length > 0 && (
             <div>
-              <h2 className="text-3xl font-headline font-bold mb-6 text-center">Your Layout Suggestions</h2>
+              <h2 className="text-3xl font-bold mb-6 text-center">Your Layout Suggestions</h2>
               <div className="space-y-6">
                 {suggestions.map((suggestion, index) => (
                   <Card key={index} className="bg-secondary/50 border-border/50">
