@@ -11,6 +11,16 @@ export interface Post {
 
 const posts: Post[] = [
   {
+    slug: 'tech-frontiers',
+    title: '探索技术新领域',
+    date: '2024-07-20',
+    excerpt: '追踪最新的技术动态，从人工智能到量子计算，洞察未来科技的脉搏。',
+    content: `科技的浪潮正以前所未有的速度向前推进，重塑着我们的世界。在“技术前沿”这个分类中，我将记录并探讨那些最激动人心的新兴技术。\n\n我们将一同关注[某个AI模型]的最新突破，它在[特定任务]上的表现令人惊叹。\n\n同时，我们也会探讨[某个开源项目]如何赋能开发者，降低了[某项技术]的门槛。\n\n此外，对于[某个硬件领域]的进展，比如[新发布的产品]，我也会分享我的第一手体验和分析。\n\n技术不仅仅是代码和电路，它关乎于可能性和未来。希望这些分享能为你打开一扇窗，窥见正在发生的未来。`,
+    image: 'https://placehold.co/600x400.png',
+    imageHint: 'abstract technology',
+    category: '技术前沿',
+  },
+  {
     slug: 'must-try-restaurants',
     title: '不容错过的美食探店',
     date: '2024-07-01',
