@@ -1,7 +1,8 @@
+
 import Link from 'next/link';
 import { Button } from './ui/button';
 import { Sheet, SheetContent, SheetTrigger } from './ui/sheet';
-import { Menu, Sparkles } from 'lucide-react';
+import { Menu } from 'lucide-react';
 
 const NavLink = ({ href, children }: { href: string; children: React.ReactNode }) => (
   <Link href={href} className="text-muted-foreground hover:text-foreground transition-colors font-medium">
@@ -17,18 +18,11 @@ export function Header() {
           Éclat
         </Link>
         <nav className="hidden md:flex items-center space-x-6 text-sm">
-          <NavLink href="/">首页</NavLink>
+          <NavLink href="/">博客</NavLink>
           <NavLink href="/about">关于</NavLink>
           <NavLink href="/contact">联系</NavLink>
+          <NavLink href="/assistant">AI 助手</NavLink>
         </nav>
-        <div className="hidden md:flex items-center gap-4">
-          <Button asChild>
-            <Link href="/assistant">
-              <Sparkles className="h-4 w-4" />
-              试用助手
-            </Link>
-          </Button>
-        </div>
         <div className="md:hidden">
           <Sheet>
             <SheetTrigger asChild>
@@ -43,15 +37,10 @@ export function Header() {
                   Éclat
                 </Link>
                 <nav className="flex flex-col space-y-6 text-lg">
-                  <NavLink href="/">首页</NavLink>
+                  <NavLink href="/">博客</NavLink>
                   <NavLink href="/about">关于</NavLink>
                   <NavLink href="/contact">联系</NavLink>
-                  <Button asChild size="lg" className="w-full">
-                    <Link href="/assistant">
-                      <Sparkles className="h-5 w-5" />
-                      试用助手
-                    </Link>
-                  </Button>
+                  <NavLink href="/assistant">AI 助手</NavLink>
                 </nav>
               </div>
             </SheetContent>
