@@ -30,7 +30,7 @@ export default function PostPage({ params }: { params: { slug: string } }) {
   const readingTime = Math.ceil(post.content.split(' ').length / 200);
 
   return (
-    <article>
+    <article className="py-12">
       <div className="container mx-auto max-w-4xl bg-content-background rounded-lg shadow-sm py-16 px-8 md:px-12">
         <header className="mb-12">
           <h1 className="text-4xl font-bold text-foreground mb-4">{post.title}</h1>

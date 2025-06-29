@@ -54,7 +54,7 @@ export default function AssistantPage() {
   };
 
   return (
-    <div>
+    <div className="py-12">
       <div className="container mx-auto max-w-4xl bg-content-background rounded-lg shadow-sm py-20 lg:py-28 px-8 md:px-12">
         <div className="text-center mb-12">
           <h1 className="text-5xl lg:text-6xl font-bold">AI 布局助手</h1>
