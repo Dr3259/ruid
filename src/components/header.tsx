@@ -1,23 +1,22 @@
-
 import Link from 'next/link';
 import { Button } from './ui/button';
 import { Sheet, SheetContent, SheetTrigger } from './ui/sheet';
 import { Menu } from 'lucide-react';
 
 const NavLink = ({ href, children }: { href: string; children: React.ReactNode }) => (
-  <Link href={href} className="text-muted-foreground hover:text-foreground transition-colors font-medium">
+  <Link href={href} className="text-foreground hover:text-primary transition-colors">
     {children}
   </Link>
 );
 
 export function Header() {
   return (
-    <header className="bg-background/80 backdrop-blur-sm sticky top-0 z-50 w-full border-b border-border/50">
-      <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
-        <Link href="/" className="text-3xl font-bold text-foreground tracking-tight">
+    <header className="border-b">
+      <div className="container mx-auto flex h-16 items-center justify-between px-4 md:px-6">
+        <Link href="/" className="text-2xl font-bold text-foreground">
           Rui:D
         </Link>
-        <nav className="hidden md:flex items-center space-x-6 text-sm">
+        <nav className="hidden md:flex items-center space-x-6 text-base">
           <NavLink href="/">博客</NavLink>
           <NavLink href="/about">关于</NavLink>
           <NavLink href="/contact">联系</NavLink>

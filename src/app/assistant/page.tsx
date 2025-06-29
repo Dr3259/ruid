@@ -54,19 +54,16 @@ export default function AssistantPage() {
   };
 
   return (
-    <div className="animate-fade-in">
+    <div>
       <div className="container mx-auto max-w-4xl px-4 md:px-6 py-20 lg:py-28">
         <div className="text-center mb-12">
-          <div className="inline-flex items-center justify-center bg-secondary p-4 rounded-full mb-6">
-            <Sparkles className="h-10 w-10 text-primary" />
-          </div>
-          <h1 className="text-5xl lg:text-6xl font-bold bg-gradient-to-br from-primary to-accent bg-clip-text text-transparent">AI 布局助手</h1>
+          <h1 className="text-5xl lg:text-6xl font-bold">AI 布局助手</h1>
           <p className="mt-4 text-lg text-muted-foreground">
             还在为如何展示您的文章而烦恼吗？让我们的 AI 为您推荐美观且引人入胜的布局。
           </p>
         </div>
         
-        <Card className="shadow-lg">
+        <Card>
           <CardHeader>
             <CardTitle>生成布局想法</CardTitle>
             <CardDescription>输入您的博客文章内容和主题即可开始。</CardDescription>
