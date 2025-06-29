@@ -9,7 +9,7 @@ export function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-center gap-8">
           <div className="text-center md:text-left">
             <Link href="/" className="text-2xl font-bold text-foreground tracking-tight">
-              Éclat
+              Rui:d
             </Link>
             <p className="text-muted-foreground mt-2 text-sm">一个关于技术、生活和创意的个人空间。</p>
           </div>
@@ -32,7 +32,7 @@ export function Footer() {
         </div>
         <div className="mt-12 border-t border-border/50 pt-8">
           <p className="text-center text-sm text-muted-foreground">
-            © {new Date().getFullYear()} Éclat. 版权所有。
+            © {new Date().getFullYear()} Rui:d. 版权所有。
           </p>
         </div>
       </div>

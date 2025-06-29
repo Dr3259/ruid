@@ -5,8 +5,8 @@ import { Footer } from '@/components/footer';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'Éclat - 个人博客',
-  description: '文字、思想和雅致的圣地。',
+  title: 'Rui:d 的网络日志',
+  description: 'Rui:d 的网络日志',
 };
 
 export default function RootLayout({

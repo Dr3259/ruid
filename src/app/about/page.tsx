@@ -19,9 +19,9 @@ export default function AboutPage() {
             />
           </div>
           <div className="space-y-6">
-            <h1 className="text-5xl lg:text-6xl font-bold bg-gradient-to-br from-primary to-accent bg-clip-text text-transparent">关于 Éclat</h1>
+            <h1 className="text-5xl lg:text-6xl font-bold bg-gradient-to-br from-primary to-accent bg-clip-text text-transparent">关于 Rui:d</h1>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Éclat 是对精致品味和美好生活艺术的颂扬。这是一个我分享热情的个人空间，从经典文学的永恒优雅到日落的短暂之美。
+              Rui:d 是一个分享我对精致品味和美好生活艺术热情的地方。这是一个我分享热情的个人空间，从经典文学的永恒优雅到日落的短暂之美。
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
               这个博客是思想、灵感和发现的精选集。我希望您能在这些页面中找到片刻的宁静反思和一丝喜悦。感谢您加入我的旅程。

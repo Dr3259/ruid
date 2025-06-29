@@ -15,7 +15,7 @@ export function Header() {
     <header className="bg-background/80 backdrop-blur-sm sticky top-0 z-50 w-full border-b border-border/50">
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="/" className="text-3xl font-bold text-foreground tracking-tight">
-          Éclat
+          Rui:d
         </Link>
         <nav className="hidden md:flex items-center space-x-6 text-sm">
           <NavLink href="/">博客</NavLink>
@@ -34,7 +34,7 @@ export function Header() {
             <SheetContent side="right">
               <div className="p-6">
                 <Link href="/" className="text-2xl font-bold text-foreground mb-8 block">
-                  Éclat
+                  Rui:d
                 </Link>
                 <nav className="flex flex-col space-y-6 text-lg">
                   <NavLink href="/">博客</NavLink>
