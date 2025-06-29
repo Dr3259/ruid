@@ -8,11 +8,6 @@ export default function HomePage() {
   return (
     <div className="container mx-auto px-4 md:px-6 py-12">
       <div className="max-w-4xl mx-auto bg-content-background p-8 md:p-12 rounded-lg shadow-sm">
-        <header className="mb-12">
-            <h1 className="text-4xl font-bold">Rui:D 的网络日志</h1>
-            <p className="mt-2 text-muted-foreground">一个关于技术、生活和创意的个人空间 〜</p>
-        </header>
-        
         <div>
           <h2 className="text-2xl font-bold border-b pb-2 mb-8">文章分类</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
