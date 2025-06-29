@@ -20,7 +20,6 @@ export function Header() {
           <NavLink href="/home">博客</NavLink>
           <NavLink href="/about">关于</NavLink>
           <NavLink href="/contact">联系</NavLink>
-          <NavLink href="/assistant">AI 助手</NavLink>
         </nav>
         <div className="md:hidden">
           <Sheet>
@@ -39,7 +38,6 @@ export function Header() {
                   <NavLink href="/home">博客</NavLink>
                   <NavLink href="/about">关于</NavLink>
                   <NavLink href="/contact">联系</NavLink>
-                  <NavLink href="/assistant">AI 助手</NavLink>
                 </nav>
               </div>
             </SheetContent>
