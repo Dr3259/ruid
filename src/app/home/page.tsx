@@ -9,7 +9,7 @@ export default function HomePage() {
     <div className="container mx-auto px-4 md:px-6 py-12">
       <div className="max-w-4xl mx-auto">
         <header className="mb-12">
-            <h1 className="text-4xl font-bold font-zcool-kuaile">Rui:D 的网络日志</h1>
+            <h1 className="text-4xl font-bold">Rui:D 的网络日志</h1>
             <p className="mt-2 text-muted-foreground">一个关于技术、生活和创意的个人空间。</p>
         </header>
         
