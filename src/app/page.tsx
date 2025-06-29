@@ -6,7 +6,7 @@ export default function SplashPage() {
   return (
     <div className="min-h-screen w-full flex items-center justify-center bg-background text-foreground">
       <div className="text-center p-8">
-        <h1 className="text-5xl md:text-7xl font-bold mb-4">
+        <h1 className="text-5xl md:text-7xl font-bold mb-4 font-zcool-kuaile">
           Rui:D 的网络日志
         </h1>
         <p className="text-lg md:text-xl text-muted-foreground mb-8">
