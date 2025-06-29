@@ -18,7 +18,7 @@ export default function RootLayout({
     <html lang="zh-CN">
       <head>
         <title>Rui:D 的网络日志</title>
-        <meta name="description" content="一个关于技术、生活和创意的个人空间〜" />
+        <meta name="description" content="一个关于技术、生活和创意的个人空间 〜" />
       </head>
       <body className="antialiased">
         <div className="flex flex-col min-h-screen">
