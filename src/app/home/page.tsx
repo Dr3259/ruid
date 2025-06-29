@@ -10,7 +10,7 @@ export default function HomePage() {
       <div className="max-w-4xl mx-auto bg-content-background p-8 md:p-12 rounded-lg shadow-sm">
         <header className="mb-12">
             <h1 className="text-4xl font-bold">Rui:D 的网络日志</h1>
-            <p className="mt-2 text-muted-foreground">一个关于技术、生活和创意的个人空间。</p>
+            <p className="mt-2 text-muted-foreground">一个关于技术、生活和创意的个人空间～</p>
         </header>
         
         <div className="space-y-12">

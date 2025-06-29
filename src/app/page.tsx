@@ -10,7 +10,7 @@ export default function SplashPage() {
           Rui:D 的网络日志
         </h1>
         <p className="text-lg md:text-xl text-muted-foreground mb-8">
-          一个关于技术、生活和创意的个人空间。
+          一个关于技术、生活和创意的个人空间～
         </p>
         <Button asChild size="lg" variant="outline">
           <Link href="/home">
