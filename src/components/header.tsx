@@ -17,15 +17,15 @@ export function Header() {
           Éclat
         </Link>
         <nav className="hidden md:flex items-center space-x-6 text-sm">
-          <NavLink href="/">Home</NavLink>
-          <NavLink href="/about">About</NavLink>
-          <NavLink href="/contact">Contact</NavLink>
+          <NavLink href="/">首页</NavLink>
+          <NavLink href="/about">关于</NavLink>
+          <NavLink href="/contact">联系</NavLink>
         </nav>
         <div className="hidden md:flex items-center gap-4">
           <Button asChild>
             <Link href="/assistant">
               <Sparkles className="h-4 w-4" />
-              Try Assistant
+              试用助手
             </Link>
           </Button>
         </div>
@@ -43,13 +43,13 @@ export function Header() {
                   Éclat
                 </Link>
                 <nav className="flex flex-col space-y-6 text-lg">
-                  <NavLink href="/">Home</NavLink>
-                  <NavLink href="/about">About</NavLink>
-                  <NavLink href="/contact">Contact</NavLink>
+                  <NavLink href="/">首页</NavLink>
+                  <NavLink href="/about">关于</NavLink>
+                  <NavLink href="/contact">联系</NavLink>
                   <Button asChild size="lg" className="w-full">
                     <Link href="/assistant">
                       <Sparkles className="h-5 w-5" />
-                      Try Assistant
+                      试用助手
                     </Link>
                   </Button>
                 </nav>

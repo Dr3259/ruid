@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
     const post = getPostBySlug(params.slug);
     if (!post) {
       return {
-        title: 'Post Not Found',
+        title: '未找到文章',
       }
     }
     return {
@@ -39,11 +39,11 @@ export default function PostPage({ params }: { params: { slug: string } }) {
           <div className="flex items-center justify-center space-x-6 text-muted-foreground text-sm font-body">
             <div className="flex items-center gap-2">
               <CalendarDays className="h-4 w-4" />
-              <span>{new Date(post.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</span>
+              <span>{new Date(post.date).toLocaleDateString('zh-CN', { year: 'numeric', month: 'long', day: 'numeric' })}</span>
             </div>
             <div className="flex items-center gap-2">
               <Clock className="h-4 w-4" />
-              <span>{readingTime} min read</span>
+              <span>{readingTime} 分钟阅读</span>
             </div>
           </div>
         </header>

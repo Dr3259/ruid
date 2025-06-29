@@ -3,9 +3,9 @@
 import { z } from 'zod';
 
 const contactSchema = z.object({
-  name: z.string().trim().min(2, { message: 'Name must be at least 2 characters.' }),
-  email: z.string().email({ message: 'Please enter a valid email address.' }),
-  message: z.string().trim().min(10, { message: 'Message must be at least 10 characters.' }),
+  name: z.string().trim().min(2, { message: '姓名至少需要 2 个字符。' }),
+  email: z.string().email({ message: '请输入有效的电子邮箱地址。' }),
+  message: z.string().trim().min(10, { message: '留言至少需要 10 个字符。' }),
 });
 
 export type FormState = {
@@ -28,7 +28,7 @@ export async function submitContactForm(prevState: FormState, formData: FormData
   if (!validatedFields.success) {
     return {
       errors: validatedFields.error.flatten().fieldErrors,
-      message: 'Please correct the errors below.',
+      message: '请修正以下错误。',
       success: false,
     };
   }
@@ -41,7 +41,7 @@ export async function submitContactForm(prevState: FormState, formData: FormData
   console.log('Message:', validatedFields.data.message);
 
   return {
-    message: 'Thank you for your message! I will get back to you soon.',
+    message: '感谢您的留言！我会尽快回复您。',
     errors: {},
     success: true,
   };

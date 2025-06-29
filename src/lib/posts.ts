@@ -11,46 +11,46 @@ export interface Post {
 const posts: Post[] = [
   {
     slug: 'the-art-of-slow-living',
-    title: 'The Art of Slow Living',
+    title: '慢生活艺术',
     date: '2024-05-15',
-    excerpt: 'In a world that glorifies "busy", discover the profound beauty of slowing down, savoring the moment, and living with intention.',
-    content: `In a world that never seems to stop, the concept of "slow living" feels like a quiet rebellion. It is not about living in slow motion, but rather about a conscious choice to live better, not faster. It's about savoring the small joys, cultivating mindfulness, and creating a life that is rich with meaning, not just filled with tasks.
+    excerpt: '在一个崇尚“忙碌”的世界里，发现放慢脚步、品味当下、有意识地生活所带来的深刻之美。',
+    content: `在一个似乎永不停歇的世界里，“慢生活”的概念像一场无声的抗议。它并非指行动迟缓，而是一种有意识的选择——追求更好的生活，而非更快。这意味着品味微小的喜悦，培养正念，并创造一个充满意义而非仅被任务填满的人生。
 
-The journey to a slower life begins with a simple shift in mindset. It’s about reclaiming your time and energy from the relentless demands of modern life. Start by identifying what truly matters to you. What brings you joy? What makes you feel alive? By focusing on these core values, you can begin to strip away the non-essential, creating space for what truly nourishes your soul.
+通往更慢生活的旅程始于心态的简单转变。它关乎于从现代生活无休止的需求中，重新夺回你的时间和精力。首先，明确什么对你而言真正重要。什么能带给你快乐？什么让你感觉充满活力？通过专注于这些核心价值，你可以开始剥离那些非必要的东西，为真正滋养你灵魂的事物创造空间。
 
-One of the cornerstones of slow living is mindfulness. This means being fully present in the moment, whether you're enjoying a cup of tea, taking a walk in nature, or engaging in a heartfelt conversation. Put away the distractions, and allow yourself to fully experience the world around you. You might be surprised at the beauty you've been missing.
+慢生活的基石之一是正念。这意味着全然地活在当下，无论是在品茗、在自然中散步，还是在进行一次真诚的对话。放下干扰，让自己完全体验周遭的世界。你可能会惊讶于自己一直以来错过的美好。
 
-Ultimately, slow living is a personal journey. There is no one-size-fits-all approach. It's about designing a life that feels authentic and fulfilling to you. It's about choosing quality over quantity, connection over consumption, and presence over productivity. It is, in essence, the art of being.`,
+归根结底，慢生活是一段个人旅程，没有一成不变的模式。它关乎于设计一种让你感觉真实而充实的生活方式，选择质量而非数量，连接而非消费，以及当下而非效率。从本质上说，这是一种存在的艺术。`,
     image: 'https://placehold.co/600x400.png',
     imageHint: 'serene landscape',
   },
   {
     slug: 'a-love-letter-to-paris',
-    title: 'A Love Letter to Paris',
+    title: '致巴黎的一封情书',
     date: '2024-04-22',
-    excerpt: 'Wandering through the charming streets of Paris, where every cobblestone seems to whisper a story of art, romance, and history.',
-    content: `Paris is more than a city; it's a feeling. It's the scent of freshly baked croissants wafting from a boulangerie, the soft glow of street lamps on a rainy evening, the murmur of conversation spilling from a crowded bistro. To walk through Paris is to walk through a living museum, a city that wears its history with an effortless grace.
+    excerpt: '漫步在巴黎迷人的街道上，每一块鹅卵石似乎都在低语着艺术、浪漫与历史的故事。',
+    content: `巴黎不仅仅是一座城市，它是一种感觉。是面包店飘出的新鲜牛角包香气，是雨夜里街灯的柔和光晕，是拥挤小酒馆里传出的低语交谈。漫步巴黎，就是穿行于一座活生生的博物馆，一座以从容优雅姿态承载其历史的城市。
 
-My favorite Parisian pastime is simply to wander. To get lost in the labyrinthine streets of Le Marais, to stumble upon a hidden courtyard, or to browse the bouquinistes along the Seine. Each arrondissement has its own unique character, its own rhythm. From the artistic soul of Montmartre to the intellectual heart of the Latin Quarter, Paris is a city of a thousand villages.
+我在巴黎最爱的消遣就是漫无目的地闲逛。在玛莱区迷宫般的街道中迷失，偶然发现一个隐秘的庭院，或是在塞纳河畔浏览旧书摊。每个区都有其独特的个性与节奏。从蒙马特的艺术灵魂到拉丁区的知识心脏，巴黎是一座由千百个村庄组成的城市。
 
-The city's beauty is not just in its grand monuments like the Eiffel Tower or the Louvre. It's in the details: the intricate ironwork of a balcony, the vibrant flowers spilling from a window box, the elegant script of a shop sign. It’s a city that invites you to look closer, to appreciate the small moments of beauty that are woven into the fabric of daily life.
+这座城市的美，并不仅仅在于埃菲尔铁塔或卢浮宫这样的宏伟地标。它存在于细节之中：阳台精致的铁艺，窗台满溢的鲜花，店招优雅的字体。这是一座邀请你走近观察、欣赏融入日常生活肌理中微小之美的城市。
 
-To me, Paris is a constant source of inspiration. It’s a reminder to seek out beauty, to live with passion, and to always, always leave room for a little romance. It's a city that captures your heart and never truly lets it go.`,
+对我而言，巴黎是灵感的永恒源泉。它提醒着我们去寻找美，去热情地生活，并且永远，永远为一点浪漫留出空间。这是一座能俘获你心，且永不真正放手的城市。`,
     image: 'https://placehold.co/600x400.png',
     imageHint: 'paris street',
   },
   {
     slug: 'the-comfort-of-a-good-book',
-    title: 'The Comfort of a Good Book',
+    title: '一本好书的慰藉',
     date: '2024-03-10',
-    excerpt: 'Exploring the magic of getting lost in a good book, and how literature can be a sanctuary in our hectic lives.',
-    content: `There are few pleasures as simple and as profound as getting lost in a good book. In a world of constant notifications and digital noise, a book offers a quiet refuge, a sanctuary for the mind and soul. It’s an invitation to step out of your own life and into another world, to walk in someone else's shoes, and to see the world through different eyes.
+    excerpt: '探索沉浸于一本好书的魔力，以及文学如何在喧嚣的生活中成为一片庇护所。',
+    content: `世间少有像沉浸于一本好书这样简单而又深刻的乐趣。在一个充斥着持续通知和数字噪音的世界里，书籍提供了一个宁静的避难所，一个心灵的庇护之地。它邀请你走出自己的生活，进入另一个世界，穿上别人的鞋子，用不同的视角看待世界。
 
-A book is a patient friend. It waits for you, ready to pick up where you left off, offering comfort, wisdom, and escape. The physical act of reading—the feel of the paper, the scent of the pages, the weight of the book in your hands—is a sensory experience that grounds you in the present moment.
+书是一位耐心的朋友。它等待着你，随时准备从你离开的地方继续，给予安慰、智慧和逃离。阅读的物理行为——纸张的触感、书页的香气、书籍在手中的分量——是一种将你根植于当下的感官体验。
 
-Literature has the power to connect us to our shared human experience. Through stories, we can explore the depths of love, loss, joy, and sorrow. We find pieces of ourselves in characters created centuries ago, and we realize that we are not alone in our struggles and our dreams. This connection is a powerful reminder of our shared humanity.
+文学拥有将我们与共同的人类经验相连接的力量。通过故事，我们可以探索爱、失、喜、悲的深处。我们在几个世纪前创造的角色身上找到自己的影子，并意识到在我们的挣扎与梦想中，我们并不孤单。这种连接有力地提醒着我们共同的人性。
 
-So, the next time you feel overwhelmed by the pace of life, I invite you to pick up a book. Allow yourself to be transported. Find comfort in the stories, find wisdom in the words, and find a quiet moment of peace in the simple act of reading.`,
+所以，下次当你感到被生活的节奏压得喘不过气时，我邀请你拿起一本书。让自己被带入其中。在故事中寻找慰藉，在文字中发现智慧，在简单的阅读行为中找到片刻的宁静。`,
     image: 'https://placehold.co/600x400.png',
     imageHint: 'open book',
   },

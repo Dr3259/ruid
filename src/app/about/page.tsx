@@ -11,7 +11,7 @@ export default function AboutPage() {
           <div>
             <Image
               src="https://placehold.co/800x1000.png"
-              alt="Portrait of the author"
+              alt="作者肖像"
               width={800}
               height={1000}
               className="rounded-lg shadow-xl aspect-[4/5] object-cover"
@@ -19,12 +19,12 @@ export default function AboutPage() {
             />
           </div>
           <div className="space-y-6">
-            <h1 className="text-5xl lg:text-6xl font-bold bg-gradient-to-br from-primary to-accent bg-clip-text text-transparent">About Éclat</h1>
+            <h1 className="text-5xl lg:text-6xl font-bold bg-gradient-to-br from-primary to-accent bg-clip-text text-transparent">关于 Éclat</h1>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Éclat is a celebration of refined taste and the art of living beautifully. It's a personal space where I share my passions, from the timeless elegance of classic literature to the fleeting beauty of a sunset.
+              Éclat 是对精致品味和美好生活艺术的颂扬。这是一个我分享热情的个人空间，从经典文学的永恒优雅到日落的短暂之美。
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              This blog is a curated collection of thoughts, inspirations, and discoveries. My hope is that you'll find a quiet moment of reflection and a spark of joy within these pages. Thank you for joining me on this journey.
+              这个博客是思想、灵感和发现的精选集。我希望您能在这些页面中找到片刻的宁静反思和一丝喜悦。感谢您加入我的旅程。
             </p>
             <div className="flex space-x-4 pt-4">
               <Button variant="outline" size="icon" asChild>

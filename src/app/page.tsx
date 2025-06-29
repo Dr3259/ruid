@@ -11,18 +11,18 @@ export default function Home() {
             Éclat
           </h1>
           <p className="mt-4 text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10">
-            A next-generation AI blog for creative expression. Discover stories that inspire, written with intelligence and style.
+            一个为创意表达而生的人工智能博客。发现启迪灵感的故事，用智慧与风格书写。
           </p>
           <div className="flex justify-center gap-4">
             <Button size="lg" asChild>
               <Link href="/assistant">
-                Try AI Assistant
+                试用 AI 助手
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Link>
             </Button>
             <Button size="lg" variant="outline" asChild>
               <Link href="/about">
-                Learn More
+                了解更多
               </Link>
             </Button>
           </div>
