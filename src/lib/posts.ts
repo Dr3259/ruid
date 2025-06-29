@@ -11,6 +11,16 @@ export interface Post {
 
 const posts: Post[] = [
   {
+    slug: 'must-try-restaurants',
+    title: '不容错过的美食探店',
+    date: '2024-07-01',
+    excerpt: '分享那些让我流连忘返的餐厅和触动味蕾的菜品。',
+    content: `美食是旅途中最美好的记忆之一。今天，我想分享几家我私藏的宝藏餐厅。\n\n第一家是位于[城市/地区]的[餐厅名A]。他们的[招牌菜]简直是味觉的盛宴，每一次品尝都有新的惊喜。\n\n如果你喜欢[菜系]，那么一定不要错过[餐厅名B]。这里的氛围和食物一样出色，特别适合和朋友小聚。\n\n最后，推荐一道我最近吃到的惊艳菜品——[菜品名]，来自[餐厅名C]。它完美地融合了[食材]和[烹饪手法]，口感层次非常丰富。\n\n希望这份清单能为你的下一次美食探索提供灵感。`,
+    image: 'https://placehold.co/600x400.png',
+    imageHint: 'delicious food',
+    category: '美食推荐',
+  },
+  {
     slug: 'must-read-books-for-creatives',
     title: '给创意工作者的必读书单',
     date: '2024-06-15',
