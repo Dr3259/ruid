@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
       }
     }
     return {
-      title: `${post.title} | Rui:d`,
+      title: `${post.title} | Rui:D`,
       description: post.excerpt,
     }
 }
