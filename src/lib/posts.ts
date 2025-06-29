@@ -11,6 +11,16 @@ export interface Post {
 
 const posts: Post[] = [
   {
+    slug: 'must-read-books-for-creatives',
+    title: '给创意工作者的必读书单',
+    date: '2024-06-15',
+    excerpt: '精选几本能激发灵感、开拓视野的书籍，适合设计师、作家及所有创意领域的从业者。',
+    content: `对于创意工作者来说，持续输入是保持创作活力的关键。今天分享几本对我影响深远的书籍。\n\n首先是《[书名A]》。这本书探讨了 [核心思想]，它完全改变了我对 [某个概念] 的看法。\n\n另一本强烈推荐的是《[书名B]》。作者用 [写作风格] 的方式，深入浅出地讲解了 [复杂主题]。其中的 [某个章节或观点] 尤其发人深省。\n\n如果你正在寻找 [某种类型] 的灵感，那么《[书名C]》绝对不容错过。它不仅是 [内容概述]，更像是一次 [阅读体验描述]。\n\n阅读这些书籍，如同与智者对话。希望这个书单也能点燃你的创意火花。`,
+    image: 'https://placehold.co/600x400.png',
+    imageHint: 'books stack',
+    category: '书籍推荐',
+  },
+  {
     slug: 'favorite-software-recommendations',
     title: '我最爱的效率软件推荐',
     date: '2024-06-01',
