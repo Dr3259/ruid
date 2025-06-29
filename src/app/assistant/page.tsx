@@ -7,7 +7,7 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { suggestLayout } from '@/ai/flows/suggest-layout';
-import { Sparkles, Wand2 } from 'lucide-react';
+import { Wand2 } from 'lucide-react';
 import { Skeleton } from '@/components/ui/skeleton';
 import { useToast } from '@/hooks/use-toast';
 
@@ -55,7 +55,7 @@ export default function AssistantPage() {
 
   return (
     <div>
-      <div className="container mx-auto max-w-4xl px-4 md:px-6 py-20 lg:py-28">
+      <div className="container mx-auto max-w-4xl bg-content-background rounded-lg shadow-sm py-20 lg:py-28 px-8 md:px-12">
         <div className="text-center mb-12">
           <h1 className="text-5xl lg:text-6xl font-bold">AI 布局助手</h1>
           <p className="mt-4 text-lg text-muted-foreground">

@@ -11,6 +11,7 @@ export default {
     extend: {
       colors: {
         background: 'hsl(var(--background))',
+        'content-background': 'hsl(var(--content-background))',
         foreground: 'hsl(var(--foreground))',
         card: {
           DEFAULT: 'hsl(var(--card))',

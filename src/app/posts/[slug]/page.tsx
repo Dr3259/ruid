@@ -31,7 +31,7 @@ export default function PostPage({ params }: { params: { slug: string } }) {
 
   return (
     <article>
-      <div className="container mx-auto px-4 md:px-6 py-16 max-w-4xl">
+      <div className="container mx-auto max-w-4xl bg-content-background rounded-lg shadow-sm py-16 px-8 md:px-12">
         <header className="mb-12">
           <h1 className="text-4xl font-bold text-foreground mb-4">{post.title}</h1>
           <div className="flex items-center space-x-6 text-muted-foreground text-sm">

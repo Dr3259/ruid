@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 
 export default function AboutPage() {
   return (
-    <div className="container mx-auto px-4 md:px-6 py-20 lg:py-28 max-w-4xl">
+    <div className="container mx-auto max-w-4xl bg-content-background rounded-lg shadow-sm py-20 lg:py-28 px-8 md:px-12">
       <div className="space-y-6">
         <h1 className="text-4xl lg:text-5xl font-bold">关于 Rui:D</h1>
         <div className="text-lg text-foreground/80 leading-relaxed space-y-4">
