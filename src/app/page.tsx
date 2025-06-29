@@ -7,7 +7,7 @@ export default function Home() {
     <div className="animate-fade-in">
       <section className="text-center py-24 md:py-40">
         <div className="container mx-auto px-4 md:px-6">
-          <h1 className="text-5xl md:text-8xl font-bold tracking-tighter mb-6 bg-gradient-to-br from-primary via-accent to-pink-400 bg-clip-text text-transparent">
+          <h1 className="text-5xl md:text-8xl font-bold tracking-tighter mb-6 bg-gradient-to-br from-primary to-accent bg-clip-text text-transparent">
             Éclat
           </h1>
           <p className="mt-4 text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10">
