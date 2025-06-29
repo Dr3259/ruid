@@ -4,8 +4,7 @@ import { ArrowRight } from 'lucide-react';
 
 export default function SplashPage() {
   return (
-    <div className="relative min-h-screen w-full flex items-center justify-center text-foreground overflow-hidden">
-      <div className="absolute inset-0 bg-background -z-10" />
+    <div className="min-h-screen w-full flex items-center justify-center bg-background text-foreground">
       <div className="text-center p-8">
         <h1 className="text-5xl md:text-7xl font-bold mb-4">
           Rui:D 的网络日志
