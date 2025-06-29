@@ -13,18 +13,23 @@ export default function HomePage() {
             <p className="mt-2 text-muted-foreground">一个关于技术、生活和创意的个人空间 〜</p>
         </header>
         
-        <div className="space-y-6">
-          <h2 className="text-2xl font-bold border-b pb-2">文章分类</h2>
-          <ul className="space-y-4 pt-4">
+        <div>
+          <h2 className="text-2xl font-bold border-b pb-2 mb-8">文章分类</h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {categories.map((category) => (
-              <li key={category.name}>
-                <Link href={`/category/${encodeURIComponent(category.name)}`} className="flex items-center text-lg text-foreground hover:text-primary transition-colors">
-                  <Folder className="mr-3 h-5 w-5" />
-                  <span>{category.name} ({category.count})</span>
-                </Link>
-              </li>
+              <Link
+                key={category.name}
+                href={`/category/${encodeURIComponent(category.name)}`}
+                className="group flex items-center justify-between rounded-xl border border-black/5 bg-white/20 p-6 shadow-lg backdrop-blur-md transition-all duration-300 ease-in-out hover:shadow-xl hover:-translate-y-1 hover:border-black/10 hover:bg-white/30"
+              >
+                <div className="flex items-center">
+                  <Folder className="mr-3 h-5 w-5 text-primary" />
+                  <span className="text-lg font-semibold text-foreground">{category.name}</span>
+                </div>
+                <span className="text-muted-foreground font-medium">{category.count}</span>
+              </Link>
             ))}
-          </ul>
+          </div>
         </div>
       </div>
     </div>
