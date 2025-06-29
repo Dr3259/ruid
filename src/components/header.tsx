@@ -13,11 +13,11 @@ export function Header() {
   return (
     <header className="border-b">
       <div className="container mx-auto flex h-16 items-center justify-between px-4 md:px-6">
-        <Link href="/" className="text-2xl font-bold text-foreground">
+        <Link href="/home" className="text-2xl font-bold text-foreground">
           Rui:D
         </Link>
         <nav className="hidden md:flex items-center space-x-6 text-base">
-          <NavLink href="/">博客</NavLink>
+          <NavLink href="/home">博客</NavLink>
           <NavLink href="/about">关于</NavLink>
           <NavLink href="/contact">联系</NavLink>
           <NavLink href="/assistant">AI 助手</NavLink>
@@ -32,11 +32,11 @@ export function Header() {
             </SheetTrigger>
             <SheetContent side="right">
               <div className="p-6">
-                <Link href="/" className="text-2xl font-bold text-foreground mb-8 block">
+                <Link href="/home" className="text-2xl font-bold text-foreground mb-8 block">
                   Rui:D
                 </Link>
                 <nav className="flex flex-col space-y-6 text-lg">
-                  <NavLink href="/">博客</NavLink>
+                  <NavLink href="/home">博客</NavLink>
                   <NavLink href="/about">关于</NavLink>
                   <NavLink href="/contact">联系</NavLink>
                   <NavLink href="/assistant">AI 助手</NavLink>
